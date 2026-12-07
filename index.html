@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>DentalSysAI — Dental AI Research Workgroup</title>
-<meta name="description" content="DentalSysAI is a student-lecturer research workgroup building AI for dental radiograph analysis, including age prediction and gender classification from X-ray images." />
+<meta name="description" content="DentalSysAI is a student-lecturer research workgroup building AI for dental radiograph analysis, including age prediction, gender classification, and federated learning across institutions." />
 <meta property="og:title" content="DentalSysAI — Dental AI Research Workgroup" />
-<meta property="og:description" content="AI for dental radiograph analysis: age prediction and gender classification from X-ray images." />
+<meta property="og:description" content="AI for dental radiograph analysis: age prediction, gender classification, and privacy-preserving federated learning from X-ray images." />
 <meta property="og:image" content="assets/hero-clinician.jpg" />
 <meta property="og:type" content="website" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f8a8a'/><text x='50' y='68' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='48' fill='white' text-anchor='middle'>DS</text></svg>" />
@@ -40,7 +40,7 @@
 
     <div class="container hero-content">
       <h1>Applying AI to dental radiographs — for forensic &amp; clinical insight.</h1>
-      <p class="lead">DentalSysAI is a research workgroup of students and lecturers building machine learning models that read panoramic and periapical X-rays to estimate biological traits — starting with age and biological sex.</p>
+      <p class="lead">DentalSysAI is a research workgroup of students and lecturers building machine learning models that read panoramic and periapical X-rays to estimate biological traits — starting with age, biological sex, and privacy-preserving federated learning across institutions.</p>
       <div class="hero-actions">
         <a href="research.html" class="btn btn-primary">Explore our research</a>
         <a href="tools.html" class="btn btn-outline">Try our tools</a>
@@ -52,11 +52,11 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">What we work on</span>
-        <h2>Two active research lines, one shared pipeline</h2>
-        <p>Both projects share a common foundation: curated dental X-ray datasets, reproducible preprocessing, and deep learning models evaluated for real-world clinical and forensic use.</p>
+        <h2>Three active research lines, one shared pipeline</h2>
+        <p>All three lines share a common foundation: curated dental X-ray datasets, reproducible preprocessing, and deep learning models evaluated for real-world clinical and forensic use.</p>
       </div>
 
-      <div class="grid grid-2">
+      <div class="grid grid-3">
         <div class="card">
           <div class="card-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg>
@@ -84,6 +84,20 @@
             <span class="tag tag-blue">Craniofacial Analysis</span>
           </div>
         </div>
+
+        <div class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.7 7.2L6.3 15.8M13.3 7.2l4.4 8.6M7.5 18h9"/></svg>
+          </div>
+          <span class="status-pill status-active">Ongoing</span>
+          <h3>Federated Learning for Dental X-ray</h3>
+          <p>Training shared dental AI models collaboratively across partner institutions without moving raw patient radiographs, addressing privacy, governance, and cross-site domain shift.</p>
+          <div class="tag-row">
+            <span class="tag">Federated Learning</span>
+            <span class="tag">Privacy-Preserving</span>
+            <span class="tag tag-blue">Multi-Institution</span>
+          </div>
+        </div>
       </div>
 
       <div class="text-center mt-40">
@@ -100,7 +114,7 @@
         <p>A snapshot of our latest project, a publication in progress, and a tool prototype.</p>
       </div>
 
-      <div class="grid grid-3">
+      <div class="grid grid-2">
         <div class="card">
           <span class="status-pill status-active">Project</span>
           <h3 class="mt-40" style="margin-top:14px;">Age Estimation from Panoramic Radiograph</h3>
@@ -112,6 +126,12 @@
           <h3 class="mt-40" style="margin-top:14px;">Sex Classification from Dental Morphology</h3>
           <p>Comparative study of CNN backbones for classifying biological sex from dental and craniofacial X-ray features.</p>
           <div class="tag-row"><span class="tag">Gender Classification</span></div>
+        </div>
+        <div class="card">
+          <span class="status-pill status-active">Project</span>
+          <h3 class="mt-40" style="margin-top:14px;">Federated Multi-Institution Dental AI</h3>
+          <p>Cross-silo federated learning benchmark for dental age estimation across partner sites while keeping raw radiographs strictly local.</p>
+          <div class="tag-row"><span class="tag">Federated Learning</span></div>
         </div>
         <div class="card">
           <span class="status-pill status-done">Tool</span>

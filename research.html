@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Research — DentalSysAI</title>
-<meta name="description" content="DentalSysAI research: age prediction and gender classification from dental X-ray images using deep learning." />
+<meta name="description" content="DentalSysAI research: age prediction, gender classification, and privacy-preserving federated learning for dental X-ray analysis." />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f8a8a'/><text x='50' y='68' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='48' fill='white' text-anchor='middle'>DS</text></svg>" />
 <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -33,8 +33,8 @@
   <section class="page-header">
     <div class="container">
       <span class="eyebrow">Research</span>
-      <h1>Understanding age and sex through dental radiographs</h1>
-      <p>Our research applies deep learning to panoramic and periapical dental X-rays to extract biologically meaningful information — supporting forensic identification, growth assessment, and clinical decision-making.</p>
+      <h1>AI for dental radiographs — across clinical tasks and institutions</h1>
+      <p>Our research applies deep learning and federated learning to panoramic and periapical dental X-rays to extract biologically meaningful information — supporting forensic identification, growth assessment, and privacy-preserving multi-institution collaboration.</p>
     </div>
   </section>
 
@@ -89,6 +89,30 @@
         </div>
       </div>
 
+      <div class="research-block">
+        <div>
+          <span class="status-pill status-active">Ongoing research</span>
+          <h2>Federated Learning for Dental Radiographs</h2>
+          <p>Deep learning models trained at a single center often lose accuracy when applied to other clinics due to differences in X-ray devices, imaging protocols, and patient demographics. However, centralizing raw dental radiographs across institutions is frequently restricted by patient privacy, ethics approvals, and institutional data governance.</p>
+          <p>We investigate cross-silo federated learning so partner dental institutions can collaboratively train shared models—starting with chronological age estimation—while raw radiographs remain strictly on-site. Only model updates and approved evaluation metrics are exchanged, with emphasis on cross-site consistency, domain-shift analysis, and prediction uncertainty.</p>
+          <div class="tag-row">
+            <span class="tag">Federated Learning</span>
+            <span class="tag tag-blue">Privacy-Preserving AI</span>
+            <span class="tag tag-muted">Multi-Institution</span>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:1rem; margin-bottom:4px;">Research pipeline</h3>
+          <ol class="pipeline">
+            <li><span class="step-num">1</span> Data governance, ethics clearance, and per-site patient-level train/validation/test splits</li>
+            <li><span class="step-num">2</span> Local quality audit and standardized preprocessing while raw X-rays stay on-site</li>
+            <li><span class="step-num">3</span> Collaborative training benchmarking FL aggregation methods (e.g. FedAvg, FedProx, SCAFFOLD, adaptive FL)</li>
+            <li><span class="step-num">4</span> Cross-site and age-subgroup evaluation using per-site MAE / RMSE, domain shift, and prediction uncertainty</li>
+            <li><span class="step-num">5</span> Audit-logged prototype validation with local inference and encrypted client-server communication</li>
+          </ol>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -96,8 +120,8 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Research areas</span>
-        <h2>Where these two lines are headed</h2>
-        <p>Longer-term, we aim to combine both models into a single biological-profile estimator, and to expand into related dental AI problems.</p>
+        <h2>Where these lines are headed</h2>
+        <p>Longer-term, we aim to combine our models into a unified biological-profile estimator trained and validated safely across partner institutions.</p>
       </div>
       <div class="grid grid-3">
         <div class="card">
@@ -112,8 +136,8 @@
         </div>
         <div class="card">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
-          <h3>Broader dataset validation</h3>
-          <p>Testing model robustness across multiple institutions, imaging devices, and demographic populations.</p>
+          <h3>Broader federated validation</h3>
+          <p>Scaling federated training and external validation across additional partner institutions, imaging devices, and demographic populations.</p>
         </div>
       </div>
     </div>
